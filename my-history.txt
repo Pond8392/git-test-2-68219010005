@@ -1,0 +1,3 @@
+* 48939de Add edit by Kantapong Kimyong
+* a0dd614 Update version to 1.5 by team
+* 3ecae9d Add index.txt for V.1
